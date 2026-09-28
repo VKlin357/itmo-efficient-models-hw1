@@ -1,0 +1,92 @@
+{
+  "flops_observed": {
+    "0": {
+      "n": 63,
+      "MAPE_pct": 0.0,
+      "median_APE_pct": 0.0,
+      "RMSE": 0.0,
+      "bias_pct": 0.0
+    },
+    "1": {
+      "n": 69,
+      "MAPE_pct": 0.0,
+      "median_APE_pct": 0.0,
+      "RMSE": 0.0,
+      "bias_pct": 0.0
+    }
+  },
+  "memory_bytes": {
+    "0": {
+      "n": 63,
+      "MAPE_pct": 47.99388341369862,
+      "median_APE_pct": 42.90297836159306,
+      "RMSE": 314203993.0793635,
+      "bias_pct": -47.99388341369862
+    },
+    "1": {
+      "n": 69,
+      "MAPE_pct": 38.7176149309706,
+      "median_APE_pct": 30.11437947765725,
+      "RMSE": 209324509.7894758,
+      "bias_pct": -38.7176149309706
+    }
+  },
+  "latency_s": {
+    "0": {
+      "n": 63,
+      "MAPE_pct": 9.211028363044822,
+      "median_APE_pct": 5.919749434081245,
+      "RMSE": 0.001610012794352051,
+      "bias_pct": 1.1112237149738293
+    },
+    "1": {
+      "n": 69,
+      "MAPE_pct": 9.292715766237727,
+      "median_APE_pct": 6.5388221440570105,
+      "RMSE": 0.0006393335085664372,
+      "bias_pct": 3.0152531805033864
+    }
+  },
+  "energy_j": {
+    "0": {
+      "n": 63,
+      "MAPE_pct": 11.263134370000765,
+      "median_APE_pct": 7.314694011363243,
+      "RMSE": 0.4989324481769291,
+      "bias_pct": -2.2578802567096377
+    },
+    "1": {
+      "n": 69,
+      "MAPE_pct": 10.57625413052987,
+      "median_APE_pct": 8.815219013203235,
+      "RMSE": 0.22238873038503873,
+      "bias_pct": -0.6892385419449504
+    }
+  },
+  "heldout_latency_by_regime": {
+    "launch": {
+      "n": 23,
+      "MAPE_pct": 6.706769847771222,
+      "median_APE_pct": 6.957541085923924,
+      "RMSE": 2.8916887857930547e-05,
+      "bias_pct": 1.286090603231801
+    },
+    "memory": {
+      "n": 46,
+      "MAPE_pct": 10.585688725470979,
+      "median_APE_pct": 6.407941191479677,
+      "RMSE": 0.0007827534155544208,
+      "bias_pct": 3.87983446913918
+    }
+  },
+  "oom": {
+    "observed": 0,
+    "predicted_lower_bound_exceeds_capacity": 0,
+    "both": 0,
+    "observed_only": 0,
+    "predicted_only": 0
+  },
+  "status_counts": {
+    "OK": 132
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "total_memory_bytes": 25252724736,
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "cudnn": 91002,
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+  "precision": "FP32",
+  "tf32": false,
+  "cudnn_benchmark": false,
+  "seed": 42,
+  "repeats": 15,
+  "warmup": 5,
+  "energy_seconds": 3,
+  "driver": "595.112.13"
+}

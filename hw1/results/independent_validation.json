@@ -1,0 +1,82 @@
+{
+  "metrics": {
+    "FLOPs": {
+      "0": {
+        "n": 63,
+        "MAPE_pct": 0.0,
+        "median_APE_pct": 0.0,
+        "bias_pct": 0.0
+      },
+      "1": {
+        "n": 69,
+        "MAPE_pct": 0.0,
+        "median_APE_pct": 0.0,
+        "bias_pct": 0.0
+      }
+    },
+    "Memory": {
+      "0": {
+        "n": 63,
+        "MAPE_pct": 47.99388341369861,
+        "median_APE_pct": 42.90297836159306,
+        "bias_pct": -47.99388341369861
+      },
+      "1": {
+        "n": 69,
+        "MAPE_pct": 38.717614930970605,
+        "median_APE_pct": 30.11437947765725,
+        "bias_pct": -38.717614930970605
+      }
+    },
+    "Latency": {
+      "0": {
+        "n": 63,
+        "MAPE_pct": 9.211028363044822,
+        "median_APE_pct": 5.919749434081245,
+        "bias_pct": 1.111223714973829
+      },
+      "1": {
+        "n": 69,
+        "MAPE_pct": 9.292715766237727,
+        "median_APE_pct": 6.5388221440570105,
+        "bias_pct": 3.015253180503387
+      }
+    },
+    "Energy": {
+      "0": {
+        "n": 63,
+        "MAPE_pct": 11.263134370000765,
+        "median_APE_pct": 7.314694011363243,
+        "bias_pct": -2.257880256709637
+      },
+      "1": {
+        "n": 69,
+        "MAPE_pct": 10.576254130529872,
+        "median_APE_pct": 8.815219013203235,
+        "bias_pct": -0.6892385419449504
+      }
+    }
+  },
+  "memory_pool_indices_sensitivity": {
+    "0": {
+      "n": 63,
+      "MAPE_pct": 35.08509322438816,
+      "median_APE_pct": 29.443462062960045,
+      "bias_pct": -35.08509322438816
+    },
+    "1": {
+      "n": 69,
+      "MAPE_pct": 21.78932420390357,
+      "median_APE_pct": 9.87638061098518,
+      "bias_pct": -21.78932420390357
+    }
+  },
+  "validation_regimes": {
+    "launch": 23,
+    "memory": 46,
+    "compute": 0
+  },
+  "energy_methods": [
+    "nvml_total_energy"
+  ]
+}

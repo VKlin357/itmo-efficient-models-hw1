@@ -1,0 +1,20 @@
+{
+  "latency": {
+    "launch_s": 2.202364202997455e-05,
+    "flops_per_s": 66652121149377.945,
+    "bytes_per_s": 555091412848.0195
+  },
+  "energy": {
+    "power_w": 92.52085211165233,
+    "joules_per_flop": 0.0,
+    "joules_per_byte": 7.215775540763855e-10,
+    "latency_theta": {
+      "launch_s": 2.202364202997455e-05,
+      "flops_per_s": 66652121149377.945,
+      "bytes_per_s": 555091412848.0195
+    }
+  },
+  "latency_jacobian_condition": 46.417339184198326,
+  "energy_design_condition": 298.0270426109855,
+  "split": "base 7x9 train; any additional coordinate held out"
+}
